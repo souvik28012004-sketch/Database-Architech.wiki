@@ -12,3 +12,5 @@
 <img width="424" height="175" alt="Screenshot 2026-01-12 220235" src="https://github.com/user-attachments/assets/7ac27138-3ab6-49c1-b97c-8c2b5a1d84c0" />
 10.Find out the username of the currently logged-in user.
 <img width="460" height="169" alt="Screenshot 2026-01-12 220521" src="https://github.com/user-attachments/assets/56adea03-ba81-408e-b2a2-b813c72e925d" />
+11.Create a nested directory structure home location/training/linux/commands in a single command.
+<img width="579" height="273" alt="Screenshot 2026-01-12 221635" src="https://github.com/user-attachments/assets/a6b674ec-bdb0-4147-ac4e-77a9b2703e07" />
