@@ -4,5 +4,7 @@
 <img width="551" height="329" alt="Screenshot 2026-01-12 215646" src="https://github.com/user-attachments/assets/c477d125-9fc3-4dae-894a-f08055e02c0a" />
 6.Use the cat commond to create a new file name notes.txt and add some text content to it.
 <img width="552" height="275" alt="Screenshot 2026-01-12 224641" src="https://github.com/user-attachments/assets/9c9d67c6-d9ba-4d3f-ab7a-91917a606961" />
+7.Display the calender for the year 2026.
+<img width="751" height="790" alt="Screenshot 2026-01-12 215945" src="https://github.com/user-attachments/assets/df898a5c-e344-49bd-90ba-20772636085f" />
 
 
