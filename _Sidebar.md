@@ -6,5 +6,7 @@
 <img width="552" height="275" alt="Screenshot 2026-01-12 224641" src="https://github.com/user-attachments/assets/9c9d67c6-d9ba-4d3f-ab7a-91917a606961" />
 7.Display the calender for the year 2026.
 <img width="751" height="790" alt="Screenshot 2026-01-12 215945" src="https://github.com/user-attachments/assets/df898a5c-e344-49bd-90ba-20772636085f" />
+8.Display the calendar for the month of October 2025.
+<img width="466" height="342" alt="Screenshot 2026-01-12 220036" src="https://github.com/user-attachments/assets/1ad5bfd2-93e5-4706-9739-34d492a0d5b4" />
 
 
