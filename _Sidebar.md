@@ -10,3 +10,5 @@
 <img width="466" height="342" alt="Screenshot 2026-01-12 220036" src="https://github.com/user-attachments/assets/1ad5bfd2-93e5-4706-9739-34d492a0d5b4" />
 9.Show the current date and time in your terminal.
 <img width="424" height="175" alt="Screenshot 2026-01-12 220235" src="https://github.com/user-attachments/assets/7ac27138-3ab6-49c1-b97c-8c2b5a1d84c0" />
+10.Find out the username of the currently logged-in user.
+<img width="460" height="169" alt="Screenshot 2026-01-12 220521" src="https://github.com/user-attachments/assets/56adea03-ba81-408e-b2a2-b813c72e925d" />
