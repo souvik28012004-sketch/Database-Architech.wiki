@@ -18,3 +18,5 @@
 <img width="695" height="903" alt="Screenshot 2026-01-12 222638" src="https://github.com/user-attachments/assets/4471aae7-d92c-4ffb-804d-db39b1284eee" />
 14.Display files in reverse order sorted by modification time.
 <img width="625" height="239" alt="Screenshot 2026-01-12 223524" src="https://github.com/user-attachments/assets/e2baf90b-4078-440a-a8b1-39fee790bff8" />
+15.display the content of calendar on the screen.
+![WhatsApp Image 2026-01-13 at 11 32 13 PM](https://github.com/user-attachments/assets/30a56c38-ab7f-480c-b00d-953f37b3638a)
